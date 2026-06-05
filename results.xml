@@ -1,15 +1,44 @@
-<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="17.717318">
-<testsuite name="auth.setup.js" timestamp="2026-06-04T10:37:15.080Z" hostname="setup" tests="1" failures="0" skipped="0" time="2.084" errors="0">
-<testcase name="Storage State" classname="auth.setup.js" time="2.084">
+<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="22.776452000000003">
+<testsuite name="auth.setup.js" timestamp="2026-06-05T12:40:07.426Z" hostname="setup" tests="1" failures="0" skipped="0" time="5.622" errors="0">
+<testcase name="Storage State" classname="auth.setup.js" time="5.622">
 </testcase>
 </testsuite>
-<testsuite name="addcart.spec.js" timestamp="2026-06-04T10:37:15.080Z" hostname="chromium" tests="1" failures="0" skipped="0" time="12.638" errors="0">
-<testcase name="add to cart" classname="addcart.spec.js" time="12.638">
+<testsuite name="addcart.spec.js" timestamp="2026-06-05T12:40:07.426Z" hostname="chromium" tests="1" failures="0" skipped="0" time="12.001" errors="0">
+<testcase name="add to cart" classname="addcart.spec.js" time="12.001">
 <system-out>
 <![CDATA[Login Successful
 Sauce Labs Backpack
 Test.allTheThings() T-Shirt (Red)
 $49.66
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tclogin.spec.js" timestamp="2026-06-05T12:40:07.426Z" hostname="chromium" tests="1" failures="0" skipped="0" time="10.554" errors="0">
+<testcase name="User Authentication › Login user" classname="tclogin.spec.js" time="10.554">
+<system-out>
+<![CDATA[om.korde
+[90mundefined[39m
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="addcart.spec.js" timestamp="2026-06-05T12:40:07.426Z" hostname="firefox" tests="1" failures="0" skipped="0" time="5.865" errors="0">
+<testcase name="add to cart" classname="addcart.spec.js" time="5.865">
+<system-out>
+<![CDATA[Login Successful
+Sauce Labs Backpack
+Test.allTheThings() T-Shirt (Red)
+$49.66
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tclogin.spec.js" timestamp="2026-06-05T12:40:07.426Z" hostname="firefox" tests="1" failures="0" skipped="0" time="4.752" errors="0">
+<testcase name="User Authentication › Login user" classname="tclogin.spec.js" time="4.752">
+<system-out>
+<![CDATA[om.korde
+[90mundefined[39m
 ]]>
 </system-out>
 </testcase>
