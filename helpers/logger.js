@@ -12,5 +12,4 @@ export class logger{
     static warn(message){
         console.log(`[WARN] [${this.getTime()}] ${message}`);
     }
-    
 }
