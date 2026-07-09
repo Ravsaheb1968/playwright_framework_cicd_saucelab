@@ -29,8 +29,9 @@ jobs:
     - name: Run Playwright tests
       run: npx playwright test --project=${{ matrix.browser }}
     - uses: actions/upload-artifact@v4
+    # if the some one cancelled the pipeling in between it check if it is cancelled then no point to upload the report
       if: ${{ !cancelled() }}
       with:
         name: playwright-report-${{ matrix.browser }}
-        path: playwright-report/
+        path: playwright-report/  
         retention-days: 30
