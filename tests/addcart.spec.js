@@ -24,5 +24,4 @@ test.describe("Add to cart", () => {
       await logout.userLogout();
       await logout.screenshot("logoutapplication");
    });
-   test("");
 })
