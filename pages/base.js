@@ -13,9 +13,11 @@ export class Basepage {
     async waitForTimeout(time){
         await this.page.waitForTimeout(time);
     }
+    
     async click(selector){
         await selector.click();
     }
+
     async fill(selector, value){
         await selector.fill(value);
     }
@@ -23,9 +25,11 @@ export class Basepage {
     async toBeVisible(selector){
         await expect(selector).toBeVisible();
     }
+
     async selectOption(selector,value){
         await selector.selectOption(value);
     }
+
     async screenshot(name){
         await this.page.screenshot({path:`./screenshots/${Date.now()}${name}.png`},);                              
     }

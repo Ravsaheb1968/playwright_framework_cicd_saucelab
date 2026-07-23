@@ -19,6 +19,10 @@ dotenv.config();
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
+  timeout: 60000,               // 60 seconds max for EACH ENTIRE test to complete
+  expect: {
+    timeout: 10000,              // each expect() assertion retries for up to 10 seconds before failing
+  },
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -32,6 +36,10 @@ export default defineConfig({
   reporter: process.env.CI ? [['html'], ['allure-playwright'], ['junit', { outputFile: "results.xml" }]] : [['html'], ['allure-playwright'], ['junit', { outputFile: 'results.xml' }]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
+    headless: true,              // run browser without a visible UI window
+    viewport: { width: 1280, height: 720 },  // browser window size
+    actionTimeout: 15000,        // each action (click, fill, etc.) waits up to 15s for element to be ready
+    navigationTimeout: 30000,
     /* Base URL to use in actions like `await page.goto('')`. */
 
     // first approaches with .env file
@@ -62,10 +70,11 @@ export default defineConfig({
 
     {
       name: 'firefox',
-      use: { ...devices['Desktop Firefox'],
-        storageState:"playwright/.auth/user.json"
+      use: {
+        ...devices['Desktop Firefox'],
+        storageState: "playwright/.auth/user.json"
       },
-      dependencies:['setup'],
+      dependencies: ['setup'],
     },
     // {
     //   name: 'webkit',

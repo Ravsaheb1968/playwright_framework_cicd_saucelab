@@ -13,7 +13,7 @@ export class Addcartpage extends Basepage {
 
     async addCart() {
         // await this.page.goto("https://www.saucedemo.com/inventory.html");
-        await this.page.pause();
+        // await this.page.pause();
         await this.toBeVisible(this.addCartPageLogo);
         await this.selectOption(this.productfilter, "Price (low to high)");
         // await this.click(this.addCartButton);
@@ -27,7 +27,7 @@ export class Addcartpage extends Basepage {
                 .filter({ hasText: product })
                 .getByRole('button', { name: 'Add to cart' })
                 .click();
-        await this.page.pause();
+        // await this.page.pause();
 
         }
 
